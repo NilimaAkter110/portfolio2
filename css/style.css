@@ -1,0 +1,66 @@
+/* all common css start  */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style-type: none;
+}
+a a :hover{
+    text-decoration: none;
+    display: inline-block;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* all common css end */
+
+.info{
+  line-height: 1.0;
+}
+.nilima{
+  padding: 100px 0;
+}
+.navlink{
+  font-size: 20px;
+  font-weight: 700;
+  color: black;
+
+}
+
+.navbar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+#bannerpart{
+  background: url(../images/dd.jpg);
+  padding: 300px 0;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+}
+.bannercontent {
+color: rgb(109, 40, 174);
+line-height: 1.0;
+}
+.display-1{
+  color: rgb(39, 77, 32);
+}
+.btn{
+  background: rgb(32, 32, 113);
+  color: white;
+}
+.story{
+  color: rgb(192, 82, 67);
+}
+.aboutpart{
+  padding-bottom: 50px 0;
+}
